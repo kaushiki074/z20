@@ -1000,3 +1000,250 @@ img {
 .outer-box {
   width: 100%;
 }
+
+/* =========================
+   LARGE PHONES (≤768px)
+========================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .navbar-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .right-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .logo img {
+    height: 60px;
+  }
+
+  /* HERO SECTION */
+  .heading {
+    font-size: 2rem;
+  }
+
+  .subheading {
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .overlay {
+    padding: 50px 15px;
+  }
+
+  /* GOALS */
+  .goals-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .goal-card img {
+    width: 100px;
+  }
+
+  /* VALUE UNLOCK */
+  .section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section-left {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .section-left h2 {
+    max-width: 100%;
+    font-size: 22px;
+  }
+
+  .vertical_divider {
+    display: none;
+  }
+
+  .section-right {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* TECH SECTION */
+  .tech-box {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .vertical-divider {
+    display: none;
+  }
+
+  .tech-text-block h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .tech-right {
+    align-items: center;
+  }
+
+  .learn-btn {
+    margin-left: 0;
+    align-self: center;
+  }
+
+  /* PARTNERSHIP */
+  .partnership-heading {
+    font-size: 1.8rem;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+  }
+
+  /* BLOG */
+  .blog-heading {
+    font-size: 2rem;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .email-input,
+  .submit-btn {
+    width: 100%;
+  }
+}
+
+
+/* =========================
+   MEDIUM PHONES (≤600px)
+========================= */
+@media (max-width: 600px) {
+
+  .heading {
+    font-size: 1.8rem;
+  }
+
+  .tech-text-block h1 {
+    font-size: 1.8rem;
+  }
+
+  .goal-card img {
+    width: 90px;
+  }
+
+  .card {
+    max-width: 280px;
+  }
+
+  .stat-number {
+    font-size: 2.2rem;
+  }
+}
+
+
+/* =========================
+   SMALL PHONES (≤480px)
+========================= */
+@media (max-width: 480px) {
+
+  .heading {
+    font-size: 1.6rem;
+  }
+
+  .tech-text-block h1 {
+    font-size: 1.6rem;
+  }
+
+  .subheading {
+    font-size: 0.9rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+
+  .goal-card img {
+    width: 80px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .blog-card img {
+    height: 150px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .partnership-heading {
+    font-size: 1.5rem;
+  }
+
+  .learn-btn {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+}
+
+
+/* =========================
+   EXTRA SMALL (≤360px)
+========================= */
+@media (max-width: 360px) {
+
+  .heading {
+    font-size: 1.4rem;
+  }
+
+  .tech-text-block h1 {
+    font-size: 1.4rem;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .contact-btn {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .goal-card img {
+    width: 70px;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+}
