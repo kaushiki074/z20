@@ -180,18 +180,18 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  overflow-x: auto;
+  overflow: hidden;
 }
 
 .goals-grid {
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  flex-wrap: nowrap; /* keep in one row */
   gap: 40px;
   max-width: 1400px;
   width: 100%;
   padding: 0 20px;
+  flex-wrap: wrap;
 }
 
 .goal-card {
@@ -248,8 +248,9 @@ body {
 .outer-box {
   background-color: #121212;
   border-radius: 16px;
+  margin: 40px auto;
+  width: calc(100% - 40px);
   padding: 50px;
-  margin: 40px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
 
@@ -439,12 +440,13 @@ body {
   padding: 80px 30px;
   display: flex;
   justify-content: center;
-  width: 1500px;
+  width: 100%;
+  max-width: 100%;
 }
 
 .tech-box {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   width: 90%;
   max-width: 1200px;
   background-color: #111;
@@ -597,9 +599,10 @@ body {
 .stats-flexbox {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 100px;
+  gap: 40px;
   justify-items: center;
   align-items: start;
+  
 }
 
 .stat-item {
@@ -920,4 +923,80 @@ body {
 .visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* =========================
+   SMALL LAPTOPS (≤1280px)
+========================= */
+@media (max-width: 1280px) {
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .heading {
+    font-size: 2.4rem;
+  }
+
+  .section-right {
+    gap: 20px;
+  }
+
+  .card {
+    width: 220px;
+  }
+
+  .tech-box {
+    gap: 20px;
+  }
+
+  .text-block h1 {
+    font-size: 2.2rem;
+  }
+}
+
+
+/* =========================
+   LARGE SCREENS (≥1440px)
+========================= */
+@media (min-width: 1440px) {
+
+  .container {
+    max-width: 1400px;
+  }
+
+  .heading {
+    font-size: 3.2rem;
+  }
+
+  .text-block h1 {
+    font-size: 3rem;
+  }
+
+  .section-right {
+    gap: 60px;
+  }
+
+  .card {
+    width: 300px;
+  }
+
+  .tech-box {
+    max-width: 1400px;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container,
+.tech-box,
+.outer-box {
+  width: 100%;
 }
